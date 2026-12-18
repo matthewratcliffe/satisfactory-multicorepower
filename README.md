@@ -2,6 +2,9 @@
 
 **16 circuits. One cable. Cleaner factories.**
 
+> [!NOTE]
+> **AI-built mod:** This mod was built entirely using AI (Claude & Codex), including its code, assets and documentation. Please keep that in mind when you use it, and report any issues you find.
+
 A Satisfactory mod: carry up to 16 independent power circuits through a single heavy-duty cable. Simplify factory wiring, centralise power distribution and eliminate cable spaghetti without sacrificing circuit isolation.
 
 Tired of running dozens of individual power lines across your factory? MultiCore Power introduces an industrial-grade power distribution system that lets you carry up to 16 independent electrical circuits through a single multicore cable.
