@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"SemVersion": "0.1.0",
+	"GameVersion": ">=520140",
+	"FriendlyName": "MultiCore Power",
+	"Description": "Run up to 16 independent power circuits through one multicore cable.",
+	"Category": "Modding",
+	"CreatedBy": "MultiCorePower",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"RequiredOnRemote": true,
+	"Modules": [
+		{
+			"Name": "MultiCorePower",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "SML",
+			"Enabled": true,
+			"SemVersion": "^3.12.0"
+		}
+	]
+}
